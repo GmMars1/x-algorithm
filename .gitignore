@@ -1,1 +1,5 @@
-__pycache__/
+# Examples and documentation files
+gm-mars/MARSRAG_PROMPTS.md
+gm-mars/NOTION_SCHEMAS.md
+gm-mars/QUICKSTART.md
+gm-mars/SYSTEM_PROMPT.md
